@@ -53,9 +53,9 @@ meta:
 
 ## Прогресс и получение сертификата
 
-Если вы авторизованы, то в разделе **<a href="https://python-academy.org/ru/trainer" target="_blank">Тренажёр</a>** можете увидеть прогресс-бар.
+Если вы авторизованы, то в разделе **<a href="https://python-academy.org/ru/trainer" target="_blank">Тренажёр</a>** можете увидеть блок «Путь к сертификату».
 
-![Прогресс бар до получения сертификата](https://python-academy.org/static/guidePage/intro-intro/progress_bar_ru.jpg)
+![Блок «Путь к сертификату» в тренажёре](https://python-academy.org/static/guidePage/intro-intro/progress_bar_ru.jpg)
 
 Как только вы достигнете 30-ти самостоятельно решённых заданий, вы сможете получить сертификат 😍.
 
